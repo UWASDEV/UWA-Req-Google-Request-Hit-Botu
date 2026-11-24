@@ -1,0 +1,13 @@
+{
+  "sets": [
+    { "keywords": ["example search query", "another query"], "domain": "example.com" }
+  ],
+  "proxyList": [
+    "socks5://user:pass@proxy-host:1080",
+    "http://user:pass@proxy-host:8080"
+  ],
+  "cookieFile": "cookies",
+  "workers": 10,
+  "location": "tr",
+  "debug": false
+}

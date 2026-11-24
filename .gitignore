@@ -1,0 +1,20 @@
+# Build output
+/uwa-req
+/uwa-req.exe
+*.exe
+
+# Runtime output (written to outputDir)
+/debug/
+gonderilen.txt
+*.hw
+
+# Local config with real proxies/paths — keep only config.example.json
+/config.json
+
+# Cookie pool
+/cookies/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
