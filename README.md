@@ -1,3 +1,7 @@
+Google'da kafaya alan premium sürüm için iletişime geçin: https://t.me/uwasdev
+
+
+
 # UWA Req: Google Request Hit Botu
 
 **Request tabanlı Google Hit Botu** — tarayıcı çalıştırmadan, saf HTTP/2 istekleriyle
